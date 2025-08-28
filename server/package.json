@@ -1,0 +1,1 @@
+json\n{\n "name": "advanced-messenger-server",\n "version": "1.0.0",\n "main": "index.js",\n "type": "module",\n "scripts": {"start":"node index.js"},\n "dependencies": {\n "cors":"^2.8.5","dotenv":"^16.4.5","express":"^4.19.2","mongoose":"^8.5.1","morgan":"^1.10.0"\n }\n}\n

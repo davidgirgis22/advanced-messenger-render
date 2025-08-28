@@ -1,0 +1,1 @@
+````js\nimport { Router } from 'express';\nimport Message from '../models/Message.js';\nconst router=Router();\nrouter.get('/',async(req,res)=>{const items=await Message.find().sort({createdAt:-1}).limit(100).lean();res.json(items.reverse());});\nrouter.post('/',async(req,res)=>{const {author,text}=req.body

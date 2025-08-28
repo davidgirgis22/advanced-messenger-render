@@ -1,0 +1,1 @@
+js\nimport mongoose from 'mongoose';\nexport async function connectDB(){\n const uri=process.env.MONGO_URI;\n if(!uri) throw new Error("Missing MONGO_URI");\n mongoose.set("strictQuery",true);\n await mongoose.connect(uri,{dbName:"advanced_messenger"});\n console.log("MongoDB connected");\n}\n

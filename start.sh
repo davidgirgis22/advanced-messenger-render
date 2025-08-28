@@ -1,0 +1,1 @@
+````bash\n#!/usr/bin/env bash\nset -e\n\ncd server\nif [ ! -d "node_modules" ]; then npm ci

@@ -1,0 +1,1 @@
+js\nimport mongoose from 'mongoose';\nconst MessageSchema=new mongoose.Schema({author:{type:String,required:true,trim:true,maxlength:40},text:{type:String,required:true,trim:true,maxlength:4000}},{timestamps:true});\nexport default mongoose.model("Message",MessageSchema);\n

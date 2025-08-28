@@ -1,0 +1,1 @@
+js\nimport dotenv from 'dotenv';\ndotenv.config();\nif(!process.env.MONGO_URI){console.warn("⚠️ MONGO_URI not set")}\n

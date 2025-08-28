@@ -1,0 +1,1 @@
+````js\nimport { Router } from 'express';\nimport User from '../models/User.js';\nconst router=Router();\nrouter.get('/',async(_req,res)=>{const users=await User.find().sort({createdAt:-1}).limit(50).lean();res.json(users);});\nrouter.post('/',async(req,res)=>{const {displayName}=req.body

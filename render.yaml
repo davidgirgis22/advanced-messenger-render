@@ -1,0 +1,1 @@
+yaml\nservices:\n - type: web\n name: advanced-messenger\n env: node\n plan: free\n buildCommand: cd client && npm install && npm run build && cd ../server && npm install\n startCommand: cd server && node index.js\n envVars:\n - key: MONGO_URI\n sync: false\n

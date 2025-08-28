@@ -1,0 +1,1 @@
+js\nimport mongoose from 'mongoose';\nconst UserSchema=new mongoose.Schema({displayName:{type:String,required:true,trim:true,maxlength:40}},{timestamps:true});\nexport default mongoose.model("User",UserSchema);\n

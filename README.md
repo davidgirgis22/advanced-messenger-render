@@ -1,0 +1,1 @@
+md\n# Advanced Messenger (Render + MongoDB Atlas)\n\n## One-time setup in Render\n1. Import this repo into Render.\n2. Add MONGO_URI env var in Render dashboard.\n3. Deploy and wait for the URL.\n
